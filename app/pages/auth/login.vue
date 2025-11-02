@@ -24,13 +24,13 @@
             <Icon name="heroicons:lock-closed" />
           </template>
           <template #end>
-            <button @click="showPassword = !showPassword" type="button">
+            <button @click.prevent="showPassword = !showPassword" type="button">
               <Icon name="heroicons:eye" v-if="showPassword" />
               <Icon name="heroicons:eye-slash" v-else />
             </button>
           </template>
         </BaseInput>
-        <BaseButton label="Login" />
+        <BaseButton type="submit" label="Login" />
       </div>
       <AuthBottomNav
         label="Dont have an account? - "

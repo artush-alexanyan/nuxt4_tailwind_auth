@@ -1,11 +1,11 @@
 <template>
   <button
+    :type="type"
     :class="[
       'inline-flex items-center justify-center rounded-xl transition-all duration-300',
       sizeClass,
       variantClass,
     ]"
-    type="button"
   >
     {{ label }}
   </button>
@@ -18,6 +18,7 @@ const props = withDefaults(
   defineProps<{
     label?: string;
     variant?: "primary" | "secondary" | "text";
+    type?: "button" | "submit";
     size?: "sm" | "md" | "lg" | "xl";
   }>(),
   {
