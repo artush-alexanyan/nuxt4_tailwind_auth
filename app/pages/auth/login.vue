@@ -1,23 +1,23 @@
 <template>
   <div>
     <AuthContainer>
-      <h2 class="2xl:text-4xl lg:text-3xl text-2xl text-center">Login</h2>
+      <h2 class="2xl:text-4xl lg:text-3xl text-2xl text-center mb-5">Login</h2>
       <div class="flex flex-col items w-full space-y-5">
         <BaseInput
           label="Email"
           type="email"
-          placeholder="Enter valid email address"
+          placeholder="Enter account email address"
           v-model="email"
         >
           <template #start>
-            <Icon name="heroicons:user" />
+            <Icon name="heroicons:at-symbol" />
           </template>
         </BaseInput>
 
         <BaseInput
           label="Password"
           :type="showPassword ? 'text' : 'password'"
-          placeholder="Create strong password"
+          placeholder="Enter account password"
           v-model="password"
         >
           <template #start>
@@ -35,7 +35,7 @@
       <AuthBottomNav
         label="Dont have an account? - "
         route-label="Create account"
-        route-path="/"
+        route-path="/auth/register"
       />
     </AuthContainer>
   </div>
